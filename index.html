@@ -1,0 +1,247 @@
+<style>
+  .subs-hub-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    padding: 28px;
+    border-radius: 16px;
+    max-width: 960px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    border: 1px solid #2a2a2a;
+    direction: rtl;
+    text-align: right;
+  }
+
+  .subs-hub-header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 18px;
+  }
+
+  .subs-creator-name {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #bb86fc;
+    background-color: rgba(187, 134, 252, 0.12);
+    border: 1px solid rgba(187, 134, 252, 0.35);
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  .subs-hub-header h2 {
+    color: #ffffff;
+    margin: 0 0 8px 0;
+    font-size: 24px;
+  }
+
+  .subs-hub-header p {
+    color: #9e9e9e;
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .subs-sections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+  }
+
+  .subs-category-box {
+    background-color: #1a1a1d;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #2e2e32;
+    box-sizing: border-box;
+  }
+
+  .subs-category-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #333;
+  }
+
+  .anime-title {
+    color: #bb86fc;
+    border-bottom-color: #bb86fc;
+  }
+
+  .movies-title {
+    color: #03dac6;
+    border-bottom-color: #03dac6;
+  }
+
+  .subs-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sub-account-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #242428;
+    padding: 12px 15px;
+    border-radius: 10px;
+    text-decoration: none !important;
+    color: #ffffff !important;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+    box-sizing: border-box;
+  }
+
+  .sub-account-card:hover {
+    background-color: #2d2d33;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  }
+
+  .anime-card:hover {
+    border-color: #bb86fc;
+  }
+
+  .movies-card:hover {
+    border-color: #03dac6;
+  }
+
+  .sub-account-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .sub-avatar-wrapper {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+  }
+
+  .sub-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #444;
+    background-color: #121212;
+    display: block;
+  }
+
+  .site-favicon-badge {
+    position: absolute;
+    bottom: -2px;
+    left: -2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #121212;
+    padding: 2px;
+    border: 1px solid #444;
+    box-sizing: border-box;
+    display: block;
+  }
+
+  .sub-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .sub-site-name {
+    font-weight: bold;
+    font-size: 16px;
+    color: #ffffff;
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: right;
+  }
+
+  .sub-username {
+    font-size: 13px;
+    color: #a0a0a0;
+    margin-top: 3px;
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: right;
+  }
+
+  .sub-arrow {
+    font-size: 18px;
+    color: #777;
+    transition: transform 0.25s ease, color 0.25s ease;
+    flex-shrink: 0;
+    margin-right: 10px;
+  }
+
+  .sub-account-card:hover .sub-arrow {
+    transform: translateX(-4px);
+    color: #ffffff;
+  }
+</style>
+
+<div class="subs-hub-container">
+  <div class="subs-hub-header">
+    <div class="subs-creator-name">Ed Rothstaylor</div>
+    <h2>📂 حساباتي في مواقع ملفات الترجمة</h2>
+    <p>تجدون هنا جميع ترجماتي الرسمية للأنمي، الكرتون، الأفلام والمسلسلات</p>
+  </div>
+
+  <div class="subs-sections-grid">
+    <div class="subs-category-box">
+      <h3 class="subs-category-title anime-title">
+        <span>🎌</span> الأنمي والأنميشن والكرتون
+      </h3>
+      <div class="subs-links-list">
+        <a href="ضع_رابط_حسابك_هنا" target="_blank" rel="noopener noreferrer" class="sub-account-card anime-card">
+          <div class="sub-account-info">
+            <div class="sub-avatar-wrapper">
+              <img src="ضع_رابط_صورتك_الشخصية_هنا" onerror="this.src='https://www.google.com/s2/favicons?domain=kitsunekko.net&sz=128'" alt="صورة الحساب" class="sub-avatar">
+              <img src="https://www.google.com/s2/favicons?domain=kitsunekko.net&sz=64" alt="أيقونة الموقع" class="site-favicon-badge">
+            </div>
+            <div class="sub-details">
+              <span class="sub-site-name">Kitsunekko</span>
+              <span class="sub-username">@Ed Rothstaylor</span>
+            </div>
+          </div>
+          <span class="sub-arrow">←</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="subs-category-box">
+      <h3 class="subs-category-title movies-title">
+        <span>🎬</span> الأفلام والمسلسلات
+      </h3>
+      <div class="subs-links-list">
+        <a href="ضع_رابط_حسابك_هنا" target="_blank" rel="noopener noreferrer" class="sub-account-card movies-card">
+          <div class="sub-account-info">
+            <div class="sub-avatar-wrapper">
+              <img src="ضع_رابط_صورتك_الشخصية_هنا" onerror="this.src='https://www.google.com/s2/favicons?domain=subsource.net&sz=128'" alt="صورة الحساب" class="sub-avatar">
+              <img src="https://www.google.com/s2/favicons?domain=subsource.net&sz=64" alt="أيقونة الموقع" class="site-favicon-badge">
+            </div>
+            <div class="sub-details">
+              <span class="sub-site-name">Subsource</span>
+              <span class="sub-username">@Ed Rothstaylor</span>
+            </div>
+          </div>
+          <span class="sub-arrow">←</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
